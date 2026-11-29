@@ -1,0 +1,8 @@
+{
+  "name": "YamanHarami Türkçe Eklentiler",
+  "description": "Cloudstream 3 için güncel Türkçe film, dizi ve anime eklenti deposu",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/YamanHarami/cs-eklentiler/builds/plugins.json"
+  ]
+}
